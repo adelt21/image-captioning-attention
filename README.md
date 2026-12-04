@@ -1,4 +1,4 @@
-# Image Captioning from Scratch — CNN + Attention + LSTM
+# Image Captioning from Scratch — CNN + Attention + LSTM (Jan 2026 - Mines Nancy)
 
 Automatic generation of an English description for any image, **without any pre-trained model**: the CNN encoder, the attention and the LSTM decoder are all trained from random weights.
 The architecture follows *Show, Attend and Tell* (Xu et al., 2015): a CNN encoder produces a 14×14 feature grid, a Bahdanau attention chooses at each word which region of the image to look at, and an LSTM decoder generates the sentence word by word.
